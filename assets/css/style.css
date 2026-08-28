@@ -623,6 +623,45 @@ button.polaroid {
 }
 
 /* ==========================================================================
+   Цены
+   ========================================================================== */
+.pricing__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+  padding-top: 12px;
+}
+.price-card {
+  background: var(--white-print);
+  border-radius: var(--radius-print);
+  padding: 24px 24px 22px;
+  box-shadow: 0 12px 26px -14px var(--shadow-strong);
+  display: flex;
+  flex-direction: column;
+}
+.price-card h3 {
+  font-size: 1.1rem;
+  margin: 0 0 8px;
+}
+.price-card__spec {
+  color: var(--ink-soft);
+  font-size: 0.86rem;
+  line-height: 1.5;
+  margin: 0;
+}
+.price-card__amount {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  color: var(--amber-deep);
+  margin: 12px 0 0;
+}
+.price-card__note {
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+  margin: 6px 0 0;
+}
+
+/* ==========================================================================
    Портфолио
    ========================================================================== */
 .portfolio__intro {
